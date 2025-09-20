@@ -44,10 +44,17 @@ assets/whisper_models/
 # FFmpeg binaries
 ffmpeg/
 ffmpeg_bin/
+ffmpeg_bin
 ffmpeg_extracted/
 ffmpeg-latest.zip
 ffmpeg.zip
 ffmpeg-new/
+tts_backend/ffmpeg_bin
+tts_backend/ffmpeg/
+tts_backend/ffmpeg_extracted/
+tts_backend/ffmpeg-latest.zip
+tts_backend/ffmpeg.zip
+tts_backend/ffmpeg-new/
 
 # Ngrok
 ngrok/
