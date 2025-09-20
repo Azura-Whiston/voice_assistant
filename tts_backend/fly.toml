@@ -1,0 +1,31 @@
+app = "piper-tts-backend"
+primary_region = "sin"  # Singapore region, change as needed
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  MODELS_DIR = "/app/models"
+  AUDIO_OUTPUT_DIR = "/app/audio_cache"
+  DEFAULT_VOICE = "en_GB-cori-medium"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 512
+
+[mounts]
+  source = "piper_models"
+  destination = "/app/models"
+
+[mounts.audio_cache]
+  source = "audio_cache"
+  destination = "/app/audio_cache"

@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Audio cache and temporary files
+audio_cache/
+tts_backend/audio_cache/
+voice_assistant_backend/audio_cache/
+
+# Models (too large for git)
+models/
+tts_backend/models/
+voice_assistant_backend/models/
+assets/models/
+assets/whisper_models/
+
+# FFmpeg binaries
+ffmpeg/
+ffmpeg_bin/
+ffmpeg_extracted/
+ffmpeg-latest.zip
+ffmpeg.zip
+ffmpeg-new/
+
+# Ngrok
+ngrok/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+log/
+
+# Test files
+test_files/
+*.mp3
+*.wav
+
+# Flutter/Dart specific (separate project)
+voice_assistant/
+
+# Docker
+.dockerignore
+
+# Temporary files
+temp_*
+*.tmp

@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openai-whisper
+gTTS
+ffmpeg-python
+SQLAlchemy
+pydantic
+python-multipart 

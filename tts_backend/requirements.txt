@@ -1,0 +1,15 @@
+fastapi==0.104.1
+uvicorn==0.23.2
+pydantic==2.4.2
+python-multipart==0.0.6
+piper-tts==1.2.0
+numpy==1.24.3
+onnxruntime==1.15.1
+soundfile==0.12.1
+redis==5.0.1
+python-dotenv==1.0.0
+pydub==0.25.1
+aiortc==1.5.0
+# Client dependencies
+requests==2.31.0
+sounddevice==0.4.6
